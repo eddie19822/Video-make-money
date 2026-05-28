@@ -1,9 +1,17 @@
 {
-  "name": "video-vlog-assistant",
+  "name": "video-make-money",
   "version": "1.0.0",
-  "description": "视频vlog小助手 — 浏览器内 AI 文案、配音、字幕与竖屏短视频合成",
+  "description": "Video-make-money · 视频vlog小助手 — AI 文案、配音、字幕与竖屏短视频一键出片",
   "type": "module",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eddie19822/Video-make-money.git"
+  },
+  "homepage": "https://github.com/eddie19822/Video-make-money#readme",
+  "bugs": {
+    "url": "https://github.com/eddie19822/Video-make-money/issues"
+  },
   "keywords": [
     "vlog",
     "short-video",

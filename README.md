@@ -24,7 +24,11 @@
 ## 快速开始（本地开发）
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/video-vlog-assistant.git
+# 独立仓库（推荐，创建空仓库 video-vlog-assistant 后）：
+# git clone git@github.com:eddie19822/video-vlog-assistant.git
+
+# 或从 AIganhuole 仓库的专用分支克隆：
+git clone -b video-vlog-assistant --single-branch git@github.com:eddie19822/AIganhuole.git video-vlog-assistant
 cd video-vlog-assistant
 
 cp .env.example .env

@@ -1,0 +1,31 @@
+{
+  "quoteId": "quote-004",
+  "quoteIndex": 4,
+  "speaker": "zh_male_shenyeboke_moon_bigtts",
+  "resourceId": "seed-tts-1.0",
+  "name": "经典配音模版（男）",
+  "mood": "melancholy",
+  "charCount": 77,
+  "durationSec": 16.968,
+  "timedCues": [
+    {
+      "text": "你是我患得患失的梦，我是你可有可无的人。",
+      "start": 0,
+      "end": 3.905
+    },
+    {
+      "text": "你拼尽全力挽留，他毫不在意得失。",
+      "start": 4.277,
+      "end": 7.722
+    },
+    {
+      "text": "分手后最煎熬的从不是离别，而是你困在回忆自愈，他却早已放下过往，开启了全新的生活。",
+      "start": 8.279000000000002,
+      "end": 16.489
+    }
+  ],
+  "cueCount": 3,
+  "source": "async",
+  "taskId": "cfed364fc52d4cc6b63b28c5fee90c62",
+  "generatedAt": "2026-05-23T08:13:36.313Z"
+}

@@ -1,0 +1,31 @@
+{
+  "quoteId": "quote-029",
+  "quoteIndex": 29,
+  "speaker": "zh_male_shenyeboke_moon_bigtts",
+  "resourceId": "seed-tts-1.0",
+  "name": "经典配音模版（男）",
+  "mood": "neutral",
+  "charCount": 76,
+  "durationSec": 20.88,
+  "timedCues": [
+    {
+      "text": "做人可以善良有底线，但必须有实力、有底线。",
+      "start": 0.135,
+      "end": 4.965
+    },
+    {
+      "text": "没有底气的善良格外廉价，没有能力的深情格外卑微。",
+      "start": 5.504,
+      "end": 11.354
+    },
+    {
+      "text": "成年人最清醒的法则：先谋生，再谋爱，先让自己站稳，再温柔待人。",
+      "start": 12.166,
+      "end": 20.396
+    }
+  ],
+  "cueCount": 3,
+  "source": "async",
+  "taskId": "d596ebd53cab4003ad3e812f0f412dcc",
+  "generatedAt": "2026-05-23T08:20:17.992Z"
+}

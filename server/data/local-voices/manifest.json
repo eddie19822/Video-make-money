@@ -1,0 +1,770 @@
+{
+  "version": 1,
+  "generatedAt": "2026-05-23T08:48:59.190Z",
+  "quoteCount": 30,
+  "speakers": [
+    {
+      "speaker": "zh_female_jitangnv_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "name": "经典配音模版（女）"
+    },
+    {
+      "speaker": "zh_male_shenyeboke_moon_bigtts",
+      "resourceId": "seed-tts-1.0",
+      "name": "经典配音模版（男）"
+    }
+  ],
+  "voiceFiles": 60,
+  "entries": [
+    {
+      "quoteId": "quote-001",
+      "quoteIndex": 1,
+      "mood": "melancholy",
+      "voices": [
+        {
+          "speaker": "zh_female_jitangnv_uranus_bigtts",
+          "resourceId": "seed-tts-2.0",
+          "name": "经典配音模版（女）",
+          "audioFile": "zh_female_jitangnv_uranus_bigtts.mp3",
+          "metaFile": "zh_female_jitangnv_uranus_bigtts.meta.json",
+          "durationSec": 26.088,
+          "cueCount": 0
+        },
+        {
+          "speaker": "zh_male_shenyeboke_moon_bigtts",
+          "resourceId": "seed-tts-1.0",
+          "name": "经典配音模版（男）",
+          "audioFile": "zh_male_shenyeboke_moon_bigtts.mp3",
+          "metaFile": "zh_male_shenyeboke_moon_bigtts.meta.json",
+          "durationSec": 24.048,
+          "cueCount": 4
+        }
+      ]
+    },
+    {
+      "quoteId": "quote-002",
+      "quoteIndex": 2,
+      "mood": "melancholy",
+      "voices": [
+        {
+          "speaker": "zh_female_jitangnv_uranus_bigtts",
+          "resourceId": "seed-tts-2.0",
+          "name": "经典配音模版（女）",
+          "audioFile": "zh_female_jitangnv_uranus_bigtts.mp3",
+          "metaFile": "zh_female_jitangnv_uranus_bigtts.meta.json",
+          "durationSec": 21.504,
+          "cueCount": 0
+        },
+        {
+          "speaker": "zh_male_shenyeboke_moon_bigtts",
+          "resourceId": "seed-tts-1.0",
+          "name": "经典配音模版（男）",
+          "audioFile": "zh_male_shenyeboke_moon_bigtts.mp3",
+          "metaFile": "zh_male_shenyeboke_moon_bigtts.meta.json",
+          "durationSec": 20.76,
+          "cueCount": 3
+        }
+      ]
+    },
+    {
+      "quoteId": "quote-003",
+      "quoteIndex": 3,
+      "mood": "melancholy",
+      "voices": [
+        {
+          "speaker": "zh_female_jitangnv_uranus_bigtts",
+          "resourceId": "seed-tts-2.0",
+          "name": "经典配音模版（女）",
+          "audioFile": "zh_female_jitangnv_uranus_bigtts.mp3",
+          "metaFile": "zh_female_jitangnv_uranus_bigtts.meta.json",
+          "durationSec": 21.48,
+          "cueCount": 0
+        },
+        {
+          "speaker": "zh_male_shenyeboke_moon_bigtts",
+          "resourceId": "seed-tts-1.0",
+          "name": "经典配音模版（男）",
+          "audioFile": "zh_male_shenyeboke_moon_bigtts.mp3",
+          "metaFile": "zh_male_shenyeboke_moon_bigtts.meta.json",
+          "durationSec": 20.88,
+          "cueCount": 3
+        }
+      ]
+    },
+    {
+      "quoteId": "quote-004",
+      "quoteIndex": 4,
+      "mood": "melancholy",
+      "voices": [
+        {
+          "speaker": "zh_female_jitangnv_uranus_bigtts",
+          "resourceId": "seed-tts-2.0",
+          "name": "经典配音模版（女）",
+          "audioFile": "zh_female_jitangnv_uranus_bigtts.mp3",
+          "metaFile": "zh_female_jitangnv_uranus_bigtts.meta.json",
+          "durationSec": 19.656,
+          "cueCount": 0
+        },
+        {
+          "speaker": "zh_male_shenyeboke_moon_bigtts",
+          "resourceId": "seed-tts-1.0",
+          "name": "经典配音模版（男）",
+          "audioFile": "zh_male_shenyeboke_moon_bigtts.mp3",
+          "metaFile": "zh_male_shenyeboke_moon_bigtts.meta.json",
+          "durationSec": 16.968,
+          "cueCount": 3
+        }
+      ]
+    },
+    {
+      "quoteId": "quote-005",
+      "quoteIndex": 5,
+      "mood": "melancholy",
+      "voices": [
+        {
+          "speaker": "zh_female_jitangnv_uranus_bigtts",
+          "resourceId": "seed-tts-2.0",
+          "name": "经典配音模版（女）",
+          "audioFile": "zh_female_jitangnv_uranus_bigtts.mp3",
+          "metaFile": "zh_female_jitangnv_uranus_bigtts.meta.json",
+          "durationSec": 23.688,
+          "cueCount": 0
+        },
+        {
+          "speaker": "zh_male_shenyeboke_moon_bigtts",
+          "resourceId": "seed-tts-1.0",
+          "name": "经典配音模版（男）",
+          "audioFile": "zh_male_shenyeboke_moon_bigtts.mp3",
+          "metaFile": "zh_male_shenyeboke_moon_bigtts.meta.json",
+          "durationSec": 22.296,
+          "cueCount": 3
+        }
+      ]
+    },
+    {
+      "quoteId": "quote-006",
+      "quoteIndex": 6,
+      "mood": "melancholy",
+      "voices": [
+        {
+          "speaker": "zh_female_jitangnv_uranus_bigtts",
+          "resourceId": "seed-tts-2.0",
+          "name": "经典配音模版（女）",
+          "audioFile": "zh_female_jitangnv_uranus_bigtts.mp3",
+          "metaFile": "zh_female_jitangnv_uranus_bigtts.meta.json",
+          "durationSec": 22.704,
+          "cueCount": 0
+        },
+        {
+          "speaker": "zh_male_shenyeboke_moon_bigtts",
+          "resourceId": "seed-tts-1.0",
+          "name": "经典配音模版（男）",
+          "audioFile": "zh_male_shenyeboke_moon_bigtts.mp3",
+          "metaFile": "zh_male_shenyeboke_moon_bigtts.meta.json",
+          "durationSec": 20.184,
+          "cueCount": 4
+        }
+      ]
+    },
+    {
+      "quoteId": "quote-007",
+      "quoteIndex": 7,
+      "mood": "healing",
+      "voices": [
+        {
+          "speaker": "zh_female_jitangnv_uranus_bigtts",
+          "resourceId": "seed-tts-2.0",
+          "name": "经典配音模版（女）",
+          "audioFile": "zh_female_jitangnv_uranus_bigtts.mp3",
+          "metaFile": "zh_female_jitangnv_uranus_bigtts.meta.json",
+          "durationSec": 23.472,
+          "cueCount": 0
+        },
+        {
+          "speaker": "zh_male_shenyeboke_moon_bigtts",
+          "resourceId": "seed-tts-1.0",
+          "name": "经典配音模版（男）",
+          "audioFile": "zh_male_shenyeboke_moon_bigtts.mp3",
+          "metaFile": "zh_male_shenyeboke_moon_bigtts.meta.json",
+          "durationSec": 24.816,
+          "cueCount": 3
+        }
+      ]
+    },
+    {
+      "quoteId": "quote-008",
+      "quoteIndex": 8,
+      "mood": "healing",
+      "voices": [
+        {
+          "speaker": "zh_female_jitangnv_uranus_bigtts",
+          "resourceId": "seed-tts-2.0",
+          "name": "经典配音模版（女）",
+          "audioFile": "zh_female_jitangnv_uranus_bigtts.mp3",
+          "metaFile": "zh_female_jitangnv_uranus_bigtts.meta.json",
+          "durationSec": 22.08,
+          "cueCount": 0
+        },
+        {
+          "speaker": "zh_male_shenyeboke_moon_bigtts",
+          "resourceId": "seed-tts-1.0",
+          "name": "经典配音模版（男）",
+          "audioFile": "zh_male_shenyeboke_moon_bigtts.mp3",
+          "metaFile": "zh_male_shenyeboke_moon_bigtts.meta.json",
+          "durationSec": 20.112,
+          "cueCount": 3
+        }
+      ]
+    },
+    {
+      "quoteId": "quote-009",
+      "quoteIndex": 9,
+      "mood": "neutral",
+      "voices": [
+        {
+          "speaker": "zh_female_jitangnv_uranus_bigtts",
+          "resourceId": "seed-tts-2.0",
+          "name": "经典配音模版（女）",
+          "audioFile": "zh_female_jitangnv_uranus_bigtts.mp3",
+          "metaFile": "zh_female_jitangnv_uranus_bigtts.meta.json",
+          "durationSec": 21.6,
+          "cueCount": 0
+        },
+        {
+          "speaker": "zh_male_shenyeboke_moon_bigtts",
+          "resourceId": "seed-tts-1.0",
+          "name": "经典配音模版（男）",
+          "audioFile": "zh_male_shenyeboke_moon_bigtts.mp3",
+          "metaFile": "zh_male_shenyeboke_moon_bigtts.meta.json",
+          "durationSec": 21.024,
+          "cueCount": 4
+        }
+      ]
+    },
+    {
+      "quoteId": "quote-010",
+      "quoteIndex": 10,
+      "mood": "healing",
+      "voices": [
+        {
+          "speaker": "zh_female_jitangnv_uranus_bigtts",
+          "resourceId": "seed-tts-2.0",
+          "name": "经典配音模版（女）",
+          "audioFile": "zh_female_jitangnv_uranus_bigtts.mp3",
+          "metaFile": "zh_female_jitangnv_uranus_bigtts.meta.json",
+          "durationSec": 25.272,
+          "cueCount": 0
+        },
+        {
+          "speaker": "zh_male_shenyeboke_moon_bigtts",
+          "resourceId": "seed-tts-1.0",
+          "name": "经典配音模版（男）",
+          "audioFile": "zh_male_shenyeboke_moon_bigtts.mp3",
+          "metaFile": "zh_male_shenyeboke_moon_bigtts.meta.json",
+          "durationSec": 23.136,
+          "cueCount": 4
+        }
+      ]
+    },
+    {
+      "quoteId": "quote-011",
+      "quoteIndex": 11,
+      "mood": "healing",
+      "voices": [
+        {
+          "speaker": "zh_female_jitangnv_uranus_bigtts",
+          "resourceId": "seed-tts-2.0",
+          "name": "经典配音模版（女）",
+          "audioFile": "zh_female_jitangnv_uranus_bigtts.mp3",
+          "metaFile": "zh_female_jitangnv_uranus_bigtts.meta.json",
+          "durationSec": 20.232,
+          "cueCount": 0
+        },
+        {
+          "speaker": "zh_male_shenyeboke_moon_bigtts",
+          "resourceId": "seed-tts-1.0",
+          "name": "经典配音模版（男）",
+          "audioFile": "zh_male_shenyeboke_moon_bigtts.mp3",
+          "metaFile": "zh_male_shenyeboke_moon_bigtts.meta.json",
+          "durationSec": 19.44,
+          "cueCount": 4
+        }
+      ]
+    },
+    {
+      "quoteId": "quote-012",
+      "quoteIndex": 12,
+      "mood": "neutral",
+      "voices": [
+        {
+          "speaker": "zh_female_jitangnv_uranus_bigtts",
+          "resourceId": "seed-tts-2.0",
+          "name": "经典配音模版（女）",
+          "audioFile": "zh_female_jitangnv_uranus_bigtts.mp3",
+          "metaFile": "zh_female_jitangnv_uranus_bigtts.meta.json",
+          "durationSec": 23.616,
+          "cueCount": 0
+        },
+        {
+          "speaker": "zh_male_shenyeboke_moon_bigtts",
+          "resourceId": "seed-tts-1.0",
+          "name": "经典配音模版（男）",
+          "audioFile": "zh_male_shenyeboke_moon_bigtts.mp3",
+          "metaFile": "zh_male_shenyeboke_moon_bigtts.meta.json",
+          "durationSec": 21.744,
+          "cueCount": 3
+        }
+      ]
+    },
+    {
+      "quoteId": "quote-013",
+      "quoteIndex": 13,
+      "mood": "melancholy",
+      "voices": [
+        {
+          "speaker": "zh_female_jitangnv_uranus_bigtts",
+          "resourceId": "seed-tts-2.0",
+          "name": "经典配音模版（女）",
+          "audioFile": "zh_female_jitangnv_uranus_bigtts.mp3",
+          "metaFile": "zh_female_jitangnv_uranus_bigtts.meta.json",
+          "durationSec": 22.656,
+          "cueCount": 0
+        },
+        {
+          "speaker": "zh_male_shenyeboke_moon_bigtts",
+          "resourceId": "seed-tts-1.0",
+          "name": "经典配音模版（男）",
+          "audioFile": "zh_male_shenyeboke_moon_bigtts.mp3",
+          "metaFile": "zh_male_shenyeboke_moon_bigtts.meta.json",
+          "durationSec": 20.76,
+          "cueCount": 3
+        }
+      ]
+    },
+    {
+      "quoteId": "quote-014",
+      "quoteIndex": 14,
+      "mood": "melancholy",
+      "voices": [
+        {
+          "speaker": "zh_female_jitangnv_uranus_bigtts",
+          "resourceId": "seed-tts-2.0",
+          "name": "经典配音模版（女）",
+          "audioFile": "zh_female_jitangnv_uranus_bigtts.mp3",
+          "metaFile": "zh_female_jitangnv_uranus_bigtts.meta.json",
+          "durationSec": 21.672,
+          "cueCount": 0
+        },
+        {
+          "speaker": "zh_male_shenyeboke_moon_bigtts",
+          "resourceId": "seed-tts-1.0",
+          "name": "经典配音模版（男）",
+          "audioFile": "zh_male_shenyeboke_moon_bigtts.mp3",
+          "metaFile": "zh_male_shenyeboke_moon_bigtts.meta.json",
+          "durationSec": 20.688,
+          "cueCount": 3
+        }
+      ]
+    },
+    {
+      "quoteId": "quote-015",
+      "quoteIndex": 15,
+      "mood": "healing",
+      "voices": [
+        {
+          "speaker": "zh_female_jitangnv_uranus_bigtts",
+          "resourceId": "seed-tts-2.0",
+          "name": "经典配音模版（女）",
+          "audioFile": "zh_female_jitangnv_uranus_bigtts.mp3",
+          "metaFile": "zh_female_jitangnv_uranus_bigtts.meta.json",
+          "durationSec": 22.032,
+          "cueCount": 0
+        },
+        {
+          "speaker": "zh_male_shenyeboke_moon_bigtts",
+          "resourceId": "seed-tts-1.0",
+          "name": "经典配音模版（男）",
+          "audioFile": "zh_male_shenyeboke_moon_bigtts.mp3",
+          "metaFile": "zh_male_shenyeboke_moon_bigtts.meta.json",
+          "durationSec": 19.512,
+          "cueCount": 3
+        }
+      ]
+    },
+    {
+      "quoteId": "quote-016",
+      "quoteIndex": 16,
+      "mood": "melancholy",
+      "voices": [
+        {
+          "speaker": "zh_female_jitangnv_uranus_bigtts",
+          "resourceId": "seed-tts-2.0",
+          "name": "经典配音模版（女）",
+          "audioFile": "zh_female_jitangnv_uranus_bigtts.mp3",
+          "metaFile": "zh_female_jitangnv_uranus_bigtts.meta.json",
+          "durationSec": 23.304,
+          "cueCount": 0
+        },
+        {
+          "speaker": "zh_male_shenyeboke_moon_bigtts",
+          "resourceId": "seed-tts-1.0",
+          "name": "经典配音模版（男）",
+          "audioFile": "zh_male_shenyeboke_moon_bigtts.mp3",
+          "metaFile": "zh_male_shenyeboke_moon_bigtts.meta.json",
+          "durationSec": 22.008,
+          "cueCount": 3
+        }
+      ]
+    },
+    {
+      "quoteId": "quote-017",
+      "quoteIndex": 17,
+      "mood": "melancholy",
+      "voices": [
+        {
+          "speaker": "zh_female_jitangnv_uranus_bigtts",
+          "resourceId": "seed-tts-2.0",
+          "name": "经典配音模版（女）",
+          "audioFile": "zh_female_jitangnv_uranus_bigtts.mp3",
+          "metaFile": "zh_female_jitangnv_uranus_bigtts.meta.json",
+          "durationSec": 23.664,
+          "cueCount": 0
+        },
+        {
+          "speaker": "zh_male_shenyeboke_moon_bigtts",
+          "resourceId": "seed-tts-1.0",
+          "name": "经典配音模版（男）",
+          "audioFile": "zh_male_shenyeboke_moon_bigtts.mp3",
+          "metaFile": "zh_male_shenyeboke_moon_bigtts.meta.json",
+          "durationSec": 21.216,
+          "cueCount": 3
+        }
+      ]
+    },
+    {
+      "quoteId": "quote-018",
+      "quoteIndex": 18,
+      "mood": "healing",
+      "voices": [
+        {
+          "speaker": "zh_female_jitangnv_uranus_bigtts",
+          "resourceId": "seed-tts-2.0",
+          "name": "经典配音模版（女）",
+          "audioFile": "zh_female_jitangnv_uranus_bigtts.mp3",
+          "metaFile": "zh_female_jitangnv_uranus_bigtts.meta.json",
+          "durationSec": 23.688,
+          "cueCount": 0
+        },
+        {
+          "speaker": "zh_male_shenyeboke_moon_bigtts",
+          "resourceId": "seed-tts-1.0",
+          "name": "经典配音模版（男）",
+          "audioFile": "zh_male_shenyeboke_moon_bigtts.mp3",
+          "metaFile": "zh_male_shenyeboke_moon_bigtts.meta.json",
+          "durationSec": 19.968,
+          "cueCount": 3
+        }
+      ]
+    },
+    {
+      "quoteId": "quote-019",
+      "quoteIndex": 19,
+      "mood": "healing",
+      "voices": [
+        {
+          "speaker": "zh_female_jitangnv_uranus_bigtts",
+          "resourceId": "seed-tts-2.0",
+          "name": "经典配音模版（女）",
+          "audioFile": "zh_female_jitangnv_uranus_bigtts.mp3",
+          "metaFile": "zh_female_jitangnv_uranus_bigtts.meta.json",
+          "durationSec": 22.32,
+          "cueCount": 0
+        },
+        {
+          "speaker": "zh_male_shenyeboke_moon_bigtts",
+          "resourceId": "seed-tts-1.0",
+          "name": "经典配音模版（男）",
+          "audioFile": "zh_male_shenyeboke_moon_bigtts.mp3",
+          "metaFile": "zh_male_shenyeboke_moon_bigtts.meta.json",
+          "durationSec": 20.424,
+          "cueCount": 3
+        }
+      ]
+    },
+    {
+      "quoteId": "quote-020",
+      "quoteIndex": 20,
+      "mood": "healing",
+      "voices": [
+        {
+          "speaker": "zh_female_jitangnv_uranus_bigtts",
+          "resourceId": "seed-tts-2.0",
+          "name": "经典配音模版（女）",
+          "audioFile": "zh_female_jitangnv_uranus_bigtts.mp3",
+          "metaFile": "zh_female_jitangnv_uranus_bigtts.meta.json",
+          "durationSec": 22.704,
+          "cueCount": 0
+        },
+        {
+          "speaker": "zh_male_shenyeboke_moon_bigtts",
+          "resourceId": "seed-tts-1.0",
+          "name": "经典配音模版（男）",
+          "audioFile": "zh_male_shenyeboke_moon_bigtts.mp3",
+          "metaFile": "zh_male_shenyeboke_moon_bigtts.meta.json",
+          "durationSec": 19.656,
+          "cueCount": 3
+        }
+      ]
+    },
+    {
+      "quoteId": "quote-021",
+      "quoteIndex": 21,
+      "mood": "healing",
+      "voices": [
+        {
+          "speaker": "zh_female_jitangnv_uranus_bigtts",
+          "resourceId": "seed-tts-2.0",
+          "name": "经典配音模版（女）",
+          "audioFile": "zh_female_jitangnv_uranus_bigtts.mp3",
+          "metaFile": "zh_female_jitangnv_uranus_bigtts.meta.json",
+          "durationSec": 23.88,
+          "cueCount": 0
+        },
+        {
+          "speaker": "zh_male_shenyeboke_moon_bigtts",
+          "resourceId": "seed-tts-1.0",
+          "name": "经典配音模版（男）",
+          "audioFile": "zh_male_shenyeboke_moon_bigtts.mp3",
+          "metaFile": "zh_male_shenyeboke_moon_bigtts.meta.json",
+          "durationSec": 22.392,
+          "cueCount": 4
+        }
+      ]
+    },
+    {
+      "quoteId": "quote-022",
+      "quoteIndex": 22,
+      "mood": "healing",
+      "voices": [
+        {
+          "speaker": "zh_female_jitangnv_uranus_bigtts",
+          "resourceId": "seed-tts-2.0",
+          "name": "经典配音模版（女）",
+          "audioFile": "zh_female_jitangnv_uranus_bigtts.mp3",
+          "metaFile": "zh_female_jitangnv_uranus_bigtts.meta.json",
+          "durationSec": 22.896,
+          "cueCount": 0
+        },
+        {
+          "speaker": "zh_male_shenyeboke_moon_bigtts",
+          "resourceId": "seed-tts-1.0",
+          "name": "经典配音模版（男）",
+          "audioFile": "zh_male_shenyeboke_moon_bigtts.mp3",
+          "metaFile": "zh_male_shenyeboke_moon_bigtts.meta.json",
+          "durationSec": 21.672,
+          "cueCount": 3
+        }
+      ]
+    },
+    {
+      "quoteId": "quote-023",
+      "quoteIndex": 23,
+      "mood": "hopeful",
+      "voices": [
+        {
+          "speaker": "zh_female_jitangnv_uranus_bigtts",
+          "resourceId": "seed-tts-2.0",
+          "name": "经典配音模版（女）",
+          "audioFile": "zh_female_jitangnv_uranus_bigtts.mp3",
+          "metaFile": "zh_female_jitangnv_uranus_bigtts.meta.json",
+          "durationSec": 20.256,
+          "cueCount": 0
+        },
+        {
+          "speaker": "zh_male_shenyeboke_moon_bigtts",
+          "resourceId": "seed-tts-1.0",
+          "name": "经典配音模版（男）",
+          "audioFile": "zh_male_shenyeboke_moon_bigtts.mp3",
+          "metaFile": "zh_male_shenyeboke_moon_bigtts.meta.json",
+          "durationSec": 20.232,
+          "cueCount": 3
+        }
+      ]
+    },
+    {
+      "quoteId": "quote-024",
+      "quoteIndex": 24,
+      "mood": "healing",
+      "voices": [
+        {
+          "speaker": "zh_female_jitangnv_uranus_bigtts",
+          "resourceId": "seed-tts-2.0",
+          "name": "经典配音模版（女）",
+          "audioFile": "zh_female_jitangnv_uranus_bigtts.mp3",
+          "metaFile": "zh_female_jitangnv_uranus_bigtts.meta.json",
+          "durationSec": 22.344,
+          "cueCount": 0
+        },
+        {
+          "speaker": "zh_male_shenyeboke_moon_bigtts",
+          "resourceId": "seed-tts-1.0",
+          "name": "经典配音模版（男）",
+          "audioFile": "zh_male_shenyeboke_moon_bigtts.mp3",
+          "metaFile": "zh_male_shenyeboke_moon_bigtts.meta.json",
+          "durationSec": 19.704,
+          "cueCount": 3
+        }
+      ]
+    },
+    {
+      "quoteId": "quote-025",
+      "quoteIndex": 25,
+      "mood": "neutral",
+      "voices": [
+        {
+          "speaker": "zh_female_jitangnv_uranus_bigtts",
+          "resourceId": "seed-tts-2.0",
+          "name": "经典配音模版（女）",
+          "audioFile": "zh_female_jitangnv_uranus_bigtts.mp3",
+          "metaFile": "zh_female_jitangnv_uranus_bigtts.meta.json",
+          "durationSec": 21.528,
+          "cueCount": 0
+        },
+        {
+          "speaker": "zh_male_shenyeboke_moon_bigtts",
+          "resourceId": "seed-tts-1.0",
+          "name": "经典配音模版（男）",
+          "audioFile": "zh_male_shenyeboke_moon_bigtts.mp3",
+          "metaFile": "zh_male_shenyeboke_moon_bigtts.meta.json",
+          "durationSec": 21.528,
+          "cueCount": 4
+        }
+      ]
+    },
+    {
+      "quoteId": "quote-026",
+      "quoteIndex": 26,
+      "mood": "neutral",
+      "voices": [
+        {
+          "speaker": "zh_female_jitangnv_uranus_bigtts",
+          "resourceId": "seed-tts-2.0",
+          "name": "经典配音模版（女）",
+          "audioFile": "zh_female_jitangnv_uranus_bigtts.mp3",
+          "metaFile": "zh_female_jitangnv_uranus_bigtts.meta.json",
+          "durationSec": 22.272,
+          "cueCount": 0
+        },
+        {
+          "speaker": "zh_male_shenyeboke_moon_bigtts",
+          "resourceId": "seed-tts-1.0",
+          "name": "经典配音模版（男）",
+          "audioFile": "zh_male_shenyeboke_moon_bigtts.mp3",
+          "metaFile": "zh_male_shenyeboke_moon_bigtts.meta.json",
+          "durationSec": 20.952,
+          "cueCount": 3
+        }
+      ]
+    },
+    {
+      "quoteId": "quote-027",
+      "quoteIndex": 27,
+      "mood": "neutral",
+      "voices": [
+        {
+          "speaker": "zh_female_jitangnv_uranus_bigtts",
+          "resourceId": "seed-tts-2.0",
+          "name": "经典配音模版（女）",
+          "audioFile": "zh_female_jitangnv_uranus_bigtts.mp3",
+          "metaFile": "zh_female_jitangnv_uranus_bigtts.meta.json",
+          "durationSec": 20.832,
+          "cueCount": 0
+        },
+        {
+          "speaker": "zh_male_shenyeboke_moon_bigtts",
+          "resourceId": "seed-tts-1.0",
+          "name": "经典配音模版（男）",
+          "audioFile": "zh_male_shenyeboke_moon_bigtts.mp3",
+          "metaFile": "zh_male_shenyeboke_moon_bigtts.meta.json",
+          "durationSec": 18.984,
+          "cueCount": 3
+        }
+      ]
+    },
+    {
+      "quoteId": "quote-028",
+      "quoteIndex": 28,
+      "mood": "neutral",
+      "voices": [
+        {
+          "speaker": "zh_female_jitangnv_uranus_bigtts",
+          "resourceId": "seed-tts-2.0",
+          "name": "经典配音模版（女）",
+          "audioFile": "zh_female_jitangnv_uranus_bigtts.mp3",
+          "metaFile": "zh_female_jitangnv_uranus_bigtts.meta.json",
+          "durationSec": 22.752,
+          "cueCount": 0
+        },
+        {
+          "speaker": "zh_male_shenyeboke_moon_bigtts",
+          "resourceId": "seed-tts-1.0",
+          "name": "经典配音模版（男）",
+          "audioFile": "zh_male_shenyeboke_moon_bigtts.mp3",
+          "metaFile": "zh_male_shenyeboke_moon_bigtts.meta.json",
+          "durationSec": 21.72,
+          "cueCount": 3
+        }
+      ]
+    },
+    {
+      "quoteId": "quote-029",
+      "quoteIndex": 29,
+      "mood": "neutral",
+      "voices": [
+        {
+          "speaker": "zh_female_jitangnv_uranus_bigtts",
+          "resourceId": "seed-tts-2.0",
+          "name": "经典配音模版（女）",
+          "audioFile": "zh_female_jitangnv_uranus_bigtts.mp3",
+          "metaFile": "zh_female_jitangnv_uranus_bigtts.meta.json",
+          "durationSec": 20.832,
+          "cueCount": 0
+        },
+        {
+          "speaker": "zh_male_shenyeboke_moon_bigtts",
+          "resourceId": "seed-tts-1.0",
+          "name": "经典配音模版（男）",
+          "audioFile": "zh_male_shenyeboke_moon_bigtts.mp3",
+          "metaFile": "zh_male_shenyeboke_moon_bigtts.meta.json",
+          "durationSec": 20.88,
+          "cueCount": 3
+        }
+      ]
+    },
+    {
+      "quoteId": "quote-030",
+      "quoteIndex": 30,
+      "mood": "neutral",
+      "voices": [
+        {
+          "speaker": "zh_female_jitangnv_uranus_bigtts",
+          "resourceId": "seed-tts-2.0",
+          "name": "经典配音模版（女）",
+          "audioFile": "zh_female_jitangnv_uranus_bigtts.mp3",
+          "metaFile": "zh_female_jitangnv_uranus_bigtts.meta.json",
+          "durationSec": 21.456,
+          "cueCount": 0
+        },
+        {
+          "speaker": "zh_male_shenyeboke_moon_bigtts",
+          "resourceId": "seed-tts-1.0",
+          "name": "经典配音模版（男）",
+          "audioFile": "zh_male_shenyeboke_moon_bigtts.mp3",
+          "metaFile": "zh_male_shenyeboke_moon_bigtts.meta.json",
+          "durationSec": 21.6,
+          "cueCount": 3
+        }
+      ]
+    }
+  ]
+}

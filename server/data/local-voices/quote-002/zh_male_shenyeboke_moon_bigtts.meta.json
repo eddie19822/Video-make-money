@@ -1,0 +1,31 @@
+{
+  "quoteId": "quote-002",
+  "quoteIndex": 2,
+  "speaker": "zh_male_shenyeboke_moon_bigtts",
+  "resourceId": "seed-tts-1.0",
+  "name": "经典配音模版（男）",
+  "mood": "melancholy",
+  "charCount": 84,
+  "durationSec": 20.76,
+  "timedCues": [
+    {
+      "text": "最大的遗憾，不是错过对的人，而是耗尽了最好的自己。",
+      "start": 0.105,
+      "end": 4.995
+    },
+    {
+      "text": "曾经为爱奋不顾身，以为真心能换真心，最后只剩疲惫和胆怯。",
+      "start": 5.48,
+      "end": 12.47
+    },
+    {
+      "text": "慢慢才明白，错的人会耗尽所有温柔，让我们再也不敢全力以赴去爱。",
+      "start": 13.011,
+      "end": 20.081
+    }
+  ],
+  "cueCount": 3,
+  "source": "async",
+  "taskId": "4ea4f0ba27004c46a757b539f5bea5ad",
+  "generatedAt": "2026-05-23T08:13:09.750Z"
+}

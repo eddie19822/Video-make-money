@@ -1,0 +1,31 @@
+{
+  "quoteId": "quote-028",
+  "quoteIndex": 28,
+  "speaker": "zh_male_shenyeboke_moon_bigtts",
+  "resourceId": "seed-tts-1.0",
+  "name": "经典配音模版（男）",
+  "mood": "neutral",
+  "charCount": 76,
+  "durationSec": 21.72,
+  "timedCues": [
+    {
+      "text": "别在最好的年纪，沉溺感情、贪图安逸。",
+      "start": 0.145,
+      "end": 4.685
+    },
+    {
+      "text": "人心易变、感情会凉，旁人终会离场，唯有能力和存款永远属于自己。",
+      "start": 5.301,
+      "end": 13.231
+    },
+    {
+      "text": "短暂温柔靠运气，长久安稳靠实力，努力成长才是人间清醒。",
+      "start": 13.724,
+      "end": 21.224
+    }
+  ],
+  "cueCount": 3,
+  "source": "async",
+  "taskId": "3fff02b5476a4b08935a1e2c2ad95116",
+  "generatedAt": "2026-05-23T08:20:04.230Z"
+}

@@ -1,0 +1,31 @@
+{
+  "quoteId": "quote-022",
+  "quoteIndex": 22,
+  "speaker": "zh_male_shenyeboke_moon_bigtts",
+  "resourceId": "seed-tts-1.0",
+  "name": "经典配音模版（男）",
+  "mood": "healing",
+  "charCount": 75,
+  "durationSec": 21.672,
+  "timedCues": [
+    {
+      "text": "把遗憾留给过往，把温柔留给当下，把期待留给未来。",
+      "start": 0.165,
+      "end": 6.055
+    },
+    {
+      "text": "过往不恋，旧事不扰，人生没有白走的路。",
+      "start": 6.6579999999999995,
+      "end": 11.738
+    },
+    {
+      "text": "所有失去都是成全，所有遗憾铺垫惊喜，心中怀温柔，岁月自会善待你。",
+      "start": 12.216,
+      "end": 21.266
+    }
+  ],
+  "cueCount": 3,
+  "source": "async",
+  "taskId": "f604d36148ed47e7a68de7363bc3f091",
+  "generatedAt": "2026-05-23T08:18:18.308Z"
+}

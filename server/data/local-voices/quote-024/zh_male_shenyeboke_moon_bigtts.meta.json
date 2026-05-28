@@ -1,0 +1,31 @@
+{
+  "quoteId": "quote-024",
+  "quoteIndex": 24,
+  "speaker": "zh_male_shenyeboke_moon_bigtts",
+  "resourceId": "seed-tts-1.0",
+  "name": "经典配音模版（男）",
+  "mood": "healing",
+  "charCount": 75,
+  "durationSec": 19.704,
+  "timedCues": [
+    {
+      "text": "人生最好的状态，是不慌不忙、不卑不亢。",
+      "start": 0.145,
+      "end": 4.455
+    },
+    {
+      "text": "不攀比他人风光，不纠结过往遗憾，不强求无谓人事。",
+      "start": 4.998,
+      "end": 9.838
+    },
+    {
+      "text": "守好本心，稳住脚步，安于当下、随心而行，平安喜乐，便是圆满人生。",
+      "start": 10.347,
+      "end": 19.217
+    }
+  ],
+  "cueCount": 3,
+  "source": "async",
+  "taskId": "8879d3375f194b0babf519b160cba9df",
+  "generatedAt": "2026-05-23T08:18:45.943Z"
+}

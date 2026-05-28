@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "previewText": "有些路，只能一个人走；有些话语，说给自己听。",
+  "generatedAt": "2026-05-23T11:25:05.875Z",
+  "voiceCount": 13,
+  "fileCount": 13,
+  "entries": [
+    {
+      "resourceId": "seed-tts-1.0",
+      "resourceLabel": "豆包语音 1.0",
+      "speaker": "zh_male_shenyeboke_moon_bigtts",
+      "name": "经典配音模版（男）",
+      "tag": "情感",
+      "audioFile": "seed-tts-1.0/zh_male_shenyeboke_moon_bigtts.mp3",
+      "bytes": 45357
+    },
+    {
+      "resourceId": "seed-tts-2.0",
+      "resourceLabel": "豆包语音 2.0",
+      "speaker": "zh_female_jitangnv_uranus_bigtts",
+      "name": "经典配音模版（女）",
+      "tag": "情感",
+      "audioFile": "seed-tts-2.0/zh_female_jitangnv_uranus_bigtts.mp3",
+      "bytes": 51693
+    },
+    {
+      "resourceId": "seed-tts-2.0",
+      "resourceLabel": "豆包语音 2.0",
+      "speaker": "zh_female_xiaohe_uranus_bigtts",
+      "name": "小何",
+      "tag": "情感",
+      "audioFile": "seed-tts-2.0/zh_female_xiaohe_uranus_bigtts.mp3",
+      "bytes": 38829
+    },
+    {
+      "resourceId": "seed-tts-2.0",
+      "resourceLabel": "豆包语音 2.0",
+      "speaker": "zh_male_m191_uranus_bigtts",
+      "name": "云舟",
+      "tag": "温暖",
+      "audioFile": "seed-tts-2.0/zh_male_m191_uranus_bigtts.mp3",
+      "bytes": 48429
+    },
+    {
+      "resourceId": "seed-tts-2.0",
+      "resourceLabel": "豆包语音 2.0",
+      "speaker": "zh_male_ruyayichen_uranus_bigtts",
+      "name": "儒雅逸辰",
+      "tag": "温暖",
+      "audioFile": "seed-tts-2.0/zh_male_ruyayichen_uranus_bigtts.mp3",
+      "bytes": 58029
+    },
+    {
+      "resourceId": "seed-tts-2.0",
+      "resourceLabel": "豆包语音 2.0",
+      "speaker": "zh_female_wenrouxiaoya_uranus_bigtts",
+      "name": "温柔小雅",
+      "tag": "情感",
+      "audioFile": "seed-tts-2.0/zh_female_wenrouxiaoya_uranus_bigtts.mp3",
+      "bytes": 46893
+    },
+    {
+      "resourceId": "seed-tts-2.0",
+      "resourceLabel": "豆包语音 2.0",
+      "speaker": "zh_female_xinlingjitang_uranus_bigtts",
+      "name": "心灵鸡汤",
+      "tag": "情感",
+      "audioFile": "seed-tts-2.0/zh_female_xinlingjitang_uranus_bigtts.mp3",
+      "bytes": 54765
+    },
+    {
+      "resourceId": "seed-tts-2.0",
+      "resourceLabel": "豆包语音 2.0",
+      "speaker": "zh_male_tangseng_uranus_bigtts",
+      "name": "唐僧",
+      "tag": "叙述",
+      "audioFile": "seed-tts-2.0/zh_male_tangseng_uranus_bigtts.mp3",
+      "bytes": 56301
+    },
+    {
+      "resourceId": "seed-tts-2.0",
+      "resourceLabel": "豆包语音 2.0",
+      "speaker": "zh_female_jiaochuannv_uranus_bigtts",
+      "name": "娇宠女",
+      "tag": "情感",
+      "audioFile": "seed-tts-2.0/zh_female_jiaochuannv_uranus_bigtts.mp3",
+      "bytes": 53421
+    },
+    {
+      "resourceId": "seed-tts-2.0",
+      "resourceLabel": "豆包语音 2.0",
+      "speaker": "zh_female_jitangmei_uranus_bigtts",
+      "name": "鸡汤妹",
+      "tag": "情感",
+      "audioFile": "seed-tts-2.0/zh_female_jitangmei_uranus_bigtts.mp3",
+      "bytes": 58029
+    },
+    {
+      "resourceId": "seed-tts-2.0",
+      "resourceLabel": "豆包语音 2.0",
+      "speaker": "zh_male_naiqimengwa_uranus_bigtts",
+      "name": "奶气萌娃",
+      "tag": "治愈",
+      "audioFile": "seed-tts-2.0/zh_male_naiqimengwa_uranus_bigtts.mp3",
+      "bytes": 64365
+    },
+    {
+      "resourceId": "seed-icl-2.0",
+      "resourceLabel": "声音复刻",
+      "speaker": "S_FEPPcqw12",
+      "name": "谢南枝",
+      "tag": "复刻",
+      "audioFile": "seed-icl-2.0/S_FEPPcqw12.mp3",
+      "bytes": 51501
+    }
+  ]
+}

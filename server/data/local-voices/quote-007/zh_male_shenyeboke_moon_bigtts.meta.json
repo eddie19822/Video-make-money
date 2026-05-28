@@ -1,0 +1,31 @@
+{
+  "quoteId": "quote-007",
+  "quoteIndex": 7,
+  "speaker": "zh_male_shenyeboke_moon_bigtts",
+  "resourceId": "seed-tts-1.0",
+  "name": "经典配音模版（男）",
+  "mood": "healing",
+  "charCount": 85,
+  "durationSec": 24.816,
+  "timedCues": [
+    {
+      "text": "成长，就是把哭声调成静音，把情绪调成免打扰。",
+      "start": 0.115,
+      "end": 6.905
+    },
+    {
+      "text": "从前受点委屈就四处倾诉，如今万般心事独自消化。",
+      "start": 7.456,
+      "end": 13.796
+    },
+    {
+      "text": "成年人的世界，从没有真正的感同身受，学会扛事、少矫情、多沉淀，才是最顶级的成熟。",
+      "start": 14.374,
+      "end": 24.254
+    }
+  ],
+  "cueCount": 3,
+  "source": "async",
+  "taskId": "80869c4d3ede468584680a5997bf547d",
+  "generatedAt": "2026-05-23T08:14:38.858Z"
+}

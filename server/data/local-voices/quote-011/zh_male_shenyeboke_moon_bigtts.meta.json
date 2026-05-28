@@ -1,0 +1,36 @@
+{
+  "quoteId": "quote-011",
+  "quoteIndex": 11,
+  "speaker": "zh_male_shenyeboke_moon_bigtts",
+  "resourceId": "seed-tts-1.0",
+  "name": "经典配音模版（男）",
+  "mood": "healing",
+  "charCount": 80,
+  "durationSec": 19.44,
+  "timedCues": [
+    {
+      "text": "别再纠结人心冷暖，别再把情绪寄托于他人。",
+      "start": 0.155,
+      "end": 4.805
+    },
+    {
+      "text": "成年人最大的清醒，就是先学会好好爱自己。",
+      "start": 5.377000000000001,
+      "end": 9.407
+    },
+    {
+      "text": "很多内耗与疲惫，都源于过度期待别人的偏爱。",
+      "start": 9.956,
+      "end": 13.846
+    },
+    {
+      "text": "真正的救赎，从来都是自己的通透与强大。",
+      "start": 14.425999999999998,
+      "end": 18.966
+    }
+  ],
+  "cueCount": 4,
+  "source": "async",
+  "taskId": "6b0320fbcd2c491f9c280f54fbcd6af0",
+  "generatedAt": "2026-05-23T08:15:35.418Z"
+}

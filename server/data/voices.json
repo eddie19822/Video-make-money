@@ -1,0 +1,27 @@
+{
+  "resources": [
+    { "id": "seed-tts-1.0", "label": "豆包语音 1.0" },
+    { "id": "seed-tts-2.0", "label": "豆包语音 2.0" },
+    { "id": "seed-icl-2.0", "label": "声音复刻" }
+  ],
+  "voices": {
+    "seed-tts-1.0": [
+      { "speaker": "zh_male_shenyeboke_moon_bigtts", "name": "经典配音模版（男）", "tag": "情感" }
+    ],
+    "seed-tts-2.0": [
+      { "speaker": "zh_female_jitangnv_uranus_bigtts", "name": "经典配音模版（女）", "tag": "情感" },
+      { "speaker": "zh_female_xiaohe_uranus_bigtts", "name": "小何", "tag": "情感" },
+      { "speaker": "zh_male_m191_uranus_bigtts", "name": "云舟", "tag": "温暖" },
+      { "speaker": "zh_male_ruyayichen_uranus_bigtts", "name": "儒雅逸辰", "tag": "温暖" },
+      { "speaker": "zh_female_wenrouxiaoya_uranus_bigtts", "name": "温柔小雅", "tag": "情感" },
+      { "speaker": "zh_female_xinlingjitang_uranus_bigtts", "name": "心灵鸡汤", "tag": "情感" },
+      { "speaker": "zh_male_tangseng_uranus_bigtts", "name": "唐僧", "tag": "叙述" },
+      { "speaker": "zh_female_jiaochuannv_uranus_bigtts", "name": "娇宠女", "tag": "情感" },
+      { "speaker": "zh_female_jitangmei_uranus_bigtts", "name": "鸡汤妹", "tag": "情感" },
+      { "speaker": "zh_male_naiqimengwa_uranus_bigtts", "name": "奶气萌娃", "tag": "治愈" }
+    ],
+    "seed-icl-2.0": [
+      { "speaker": "S_FEPPcqw12", "name": "谢南枝", "tag": "复刻" }
+    ]
+  }
+}

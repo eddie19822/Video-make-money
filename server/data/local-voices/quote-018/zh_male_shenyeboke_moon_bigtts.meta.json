@@ -1,0 +1,31 @@
+{
+  "quoteId": "quote-018",
+  "quoteIndex": 18,
+  "speaker": "zh_male_shenyeboke_moon_bigtts",
+  "resourceId": "seed-tts-1.0",
+  "name": "经典配音模版（男）",
+  "mood": "healing",
+  "charCount": 80,
+  "durationSec": 19.968,
+  "timedCues": [
+    {
+      "text": "幸福的婚姻从不是靠运气，而是靠用心经营。",
+      "start": 0.125,
+      "end": 4.685
+    },
+    {
+      "text": "柴米油盐虽消磨爱意，也最见证真心。",
+      "start": 5.311,
+      "end": 8.911
+    },
+    {
+      "text": "少一点指责抱怨，多一点温柔体谅，少一点冷漠敷衍，多一点双向付出，平淡日子也能温暖长久。",
+      "start": 9.477,
+      "end": 19.507
+    }
+  ],
+  "cueCount": 3,
+  "source": "async",
+  "taskId": "53affae15e7a4847a8137318ba684005",
+  "generatedAt": "2026-05-23T08:17:22.928Z"
+}

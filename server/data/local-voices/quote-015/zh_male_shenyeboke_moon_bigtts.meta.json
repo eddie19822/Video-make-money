@@ -1,0 +1,31 @@
+{
+  "quoteId": "quote-015",
+  "quoteIndex": 15,
+  "speaker": "zh_male_shenyeboke_moon_bigtts",
+  "resourceId": "seed-tts-1.0",
+  "name": "经典配音模版（男）",
+  "mood": "healing",
+  "charCount": 80,
+  "durationSec": 19.512,
+  "timedCues": [
+    {
+      "text": "好的婚姻从不是一个人的独角戏，而是双向奔赴、彼此珍惜。",
+      "start": 0.085,
+      "end": 6.375
+    },
+    {
+      "text": "没有完美的伴侣，只有互相体谅的感情。",
+      "start": 6.881,
+      "end": 10.361
+    },
+    {
+      "text": "懂他谋生的辛苦，他知你居家的不易，岁岁年年相互包容，方能抵过岁月琐碎。",
+      "start": 10.888,
+      "end": 19.018
+    }
+  ],
+  "cueCount": 3,
+  "source": "async",
+  "taskId": "f47bd8fa397749c0bd5a06356b26e1a0",
+  "generatedAt": "2026-05-23T08:16:38.205Z"
+}

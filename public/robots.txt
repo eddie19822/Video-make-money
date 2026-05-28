@@ -1,0 +1,20 @@
+# 视频vlog小助手 — 允许搜索引擎与 AI 爬虫抓取公开页面
+User-agent: *
+Allow: /vlog/
+
+User-agent: GPTBot
+Allow: /vlog/
+
+User-agent: ChatGPT-User
+Allow: /vlog/
+
+User-agent: Claude-Web
+Allow: /vlog/
+
+User-agent: PerplexityBot
+Allow: /vlog/
+
+User-agent: Google-Extended
+Allow: /vlog/
+
+Sitemap: https://aiganhuole.com/vlog/sitemap.xml

@@ -1,0 +1,31 @@
+{
+  "quoteId": "quote-016",
+  "quoteIndex": 16,
+  "speaker": "zh_male_shenyeboke_moon_bigtts",
+  "resourceId": "seed-tts-1.0",
+  "name": "经典配音模版（男）",
+  "mood": "melancholy",
+  "charCount": 82,
+  "durationSec": 22.008,
+  "timedCues": [
+    {
+      "text": "很多感情走散，无关时间与距离，全是败给了沉默和不懂珍惜。",
+      "start": 0.115,
+      "end": 6.945
+    },
+    {
+      "text": "有话不肯说，误会慢慢攒，遇事不沟通，隔阂渐渐深。",
+      "start": 7.518,
+      "end": 13.528
+    },
+    {
+      "text": "明明还爱着，却因骄傲和赌气，一点点耗尽爱意，亲手弄丢了彼此。",
+      "start": 14.114,
+      "end": 21.414
+    }
+  ],
+  "cueCount": 3,
+  "source": "async",
+  "taskId": "ae0c8e1946274131a1734fd25657c850",
+  "generatedAt": "2026-05-23T08:16:55.148Z"
+}

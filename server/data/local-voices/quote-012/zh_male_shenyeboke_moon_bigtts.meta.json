@@ -1,0 +1,31 @@
+{
+  "quoteId": "quote-012",
+  "quoteIndex": 12,
+  "speaker": "zh_male_shenyeboke_moon_bigtts",
+  "resourceId": "seed-tts-1.0",
+  "name": "经典配音模版（男）",
+  "mood": "neutral",
+  "charCount": 82,
+  "durationSec": 21.744,
+  "timedCues": [
+    {
+      "text": "阅历越多，越懂得顺其自然。",
+      "start": 0.245,
+      "end": 4.095
+    },
+    {
+      "text": "不属于你的缘分不必挽留，不在意你的人不必强求。",
+      "start": 4.67,
+      "end": 9.96
+    },
+    {
+      "text": "人生本就是得失交替，放下执念、看淡遗憾、接受无常，不纠缠过往，不焦虑未来，方能活得轻松自在。",
+      "start": 10.54,
+      "end": 21.24
+    }
+  ],
+  "cueCount": 3,
+  "source": "async",
+  "taskId": "884fc26b825d456991b6b28a96b440a8",
+  "generatedAt": "2026-05-23T08:15:50.695Z"
+}

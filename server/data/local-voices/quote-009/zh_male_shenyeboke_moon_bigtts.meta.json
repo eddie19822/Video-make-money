@@ -1,0 +1,36 @@
+{
+  "quoteId": "quote-009",
+  "quoteIndex": 9,
+  "speaker": "zh_male_shenyeboke_moon_bigtts",
+  "resourceId": "seed-tts-1.0",
+  "name": "经典配音模版（男）",
+  "mood": "neutral",
+  "charCount": 82,
+  "durationSec": 21.024,
+  "timedCues": [
+    {
+      "text": "心软是病，情深致命。",
+      "start": 0.115,
+      "end": 2.885
+    },
+    {
+      "text": "做人可以善良大度，但一定要有锋芒。",
+      "start": 3.4619999999999997,
+      "end": 6.802
+    },
+    {
+      "text": "无底线的包容和原谅，只会换来别人的得寸进尺。",
+      "start": 7.382,
+      "end": 11.442
+    },
+    {
+      "text": "深情要留给值得的人，善待自己、守住底线，才是成年人最该修习的功课。",
+      "start": 11.989,
+      "end": 20.529
+    }
+  ],
+  "cueCount": 4,
+  "source": "async",
+  "taskId": "bf83ab2696f24b7d998bc76a85887c3c",
+  "generatedAt": "2026-05-23T08:15:06.481Z"
+}

@@ -1,0 +1,31 @@
+{
+  "quoteId": "quote-027",
+  "quoteIndex": 27,
+  "speaker": "zh_male_shenyeboke_moon_bigtts",
+  "resourceId": "seed-tts-1.0",
+  "name": "经典配音模版（男）",
+  "mood": "neutral",
+  "charCount": 78,
+  "durationSec": 18.984,
+  "timedCues": [
+    {
+      "text": "女人经济独立，从不是为了强势，而是为了拥有选择的权利。",
+      "start": 0,
+      "end": 5.685
+    },
+    {
+      "text": "不用为生计妥协婚姻，不用为钱财卑微讨好。",
+      "start": 6.197,
+      "end": 10.137
+    },
+    {
+      "text": "手里有钱，心中不慌，经济独立方能人格独立，这是女人最硬的底气。",
+      "start": 10.633,
+      "end": 18.563
+    }
+  ],
+  "cueCount": 3,
+  "source": "async",
+  "taskId": "069bcd7cd6a745ff8c219e447f8cf297",
+  "generatedAt": "2026-05-23T08:19:28.791Z"
+}

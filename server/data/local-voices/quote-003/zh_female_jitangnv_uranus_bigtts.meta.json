@@ -1,0 +1,15 @@
+{
+  "quoteId": "quote-003",
+  "quoteIndex": 3,
+  "speaker": "zh_female_jitangnv_uranus_bigtts",
+  "resourceId": "seed-tts-2.0",
+  "name": "经典配音模版（女）",
+  "mood": "melancholy",
+  "charCount": 83,
+  "durationSec": 21.48,
+  "timedCues": null,
+  "cueCount": 0,
+  "source": "sse-2.0",
+  "taskId": null,
+  "generatedAt": "2026-05-23T08:13:14.857Z"
+}

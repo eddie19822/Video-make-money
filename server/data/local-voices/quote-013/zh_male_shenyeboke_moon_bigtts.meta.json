@@ -1,0 +1,31 @@
+{
+  "quoteId": "quote-013",
+  "quoteIndex": 13,
+  "speaker": "zh_male_shenyeboke_moon_bigtts",
+  "resourceId": "seed-tts-1.0",
+  "name": "经典配音模版（男）",
+  "mood": "melancholy",
+  "charCount": 83,
+  "durationSec": 20.76,
+  "timedCues": [
+    {
+      "text": "婚姻里最可怕的不是争吵，而是无话可说，是枕边人的冷漠敷衍。",
+      "start": 0.085,
+      "end": 5.975
+    },
+    {
+      "text": "白天各司其职，夜晚同床异梦。",
+      "start": 6.5840000000000005,
+      "end": 10.604
+    },
+    {
+      "text": "满心委屈无人倾听，满心期待次次落空，比单身更孤独的，是身处婚姻，却始终孤身一人。",
+      "start": 11.139,
+      "end": 20.289
+    }
+  ],
+  "cueCount": 3,
+  "source": "async",
+  "taskId": "27d79012179343da9994268c41544e70",
+  "generatedAt": "2026-05-23T08:16:04.812Z"
+}

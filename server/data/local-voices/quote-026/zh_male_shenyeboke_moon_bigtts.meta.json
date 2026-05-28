@@ -1,0 +1,31 @@
+{
+  "quoteId": "quote-026",
+  "quoteIndex": 26,
+  "speaker": "zh_male_shenyeboke_moon_bigtts",
+  "resourceId": "seed-tts-1.0",
+  "name": "经典配音模版（男）",
+  "mood": "neutral",
+  "charCount": 82,
+  "durationSec": 20.952,
+  "timedCues": [
+    {
+      "text": "别轻视金钱的意义，贫穷不仅限制眼界，更会磨灭尊严、消耗感情。",
+      "start": 0.145,
+      "end": 7.135
+    },
+    {
+      "text": "很多关系的变淡，看似是人心冷漠，实则是现实差距。",
+      "start": 7.745,
+      "end": 13.065
+    },
+    {
+      "text": "努力赚钱，守住自身体面，护住身边温暖，是成年人的必修课。",
+      "start": 13.591,
+      "end": 20.391
+    }
+  ],
+  "cueCount": 3,
+  "source": "async",
+  "taskId": "e5115c2590564db8883d44e2c7733abe",
+  "generatedAt": "2026-05-23T08:19:14.039Z"
+}

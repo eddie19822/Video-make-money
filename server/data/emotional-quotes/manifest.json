@@ -1,0 +1,458 @@
+{
+  "version": 2,
+  "generatedAt": "2026-05-23T08:22:32.775Z",
+  "count": 30,
+  "charRange": [
+    75,
+    100
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "label": "遗憾扎心",
+      "tagline": "高共情、易走心"
+    },
+    {
+      "id": "2",
+      "label": "清醒成长",
+      "tagline": "高转发、吸粉固粉"
+    },
+    {
+      "id": "3",
+      "label": "婚姻亲密",
+      "tagline": "戳中女性、高转化"
+    },
+    {
+      "id": "4",
+      "label": "自我治愈",
+      "tagline": "高收藏、慢热长效"
+    },
+    {
+      "id": "5",
+      "label": "现实底气",
+      "tagline": "戳人性、适合变现"
+    }
+  ],
+  "items": [
+    {
+      "index": 1,
+      "id": "quote-001",
+      "category": "1",
+      "categoryLabel": "遗憾扎心",
+      "mood": "melancholy",
+      "theme": "遗憾扎心｜高共情、易走心",
+      "charCount": 92,
+      "quotePreview": "后来才懂，不是所有喜欢都有结果，有些人遇见，已是上上签。你掏心掏肺、念念不忘，他",
+      "files": {
+        "json": "quote-001.json",
+        "txt": "quote-001.txt"
+      }
+    },
+    {
+      "index": 2,
+      "id": "quote-002",
+      "category": "1",
+      "categoryLabel": "遗憾扎心",
+      "mood": "melancholy",
+      "theme": "遗憾扎心｜高共情、易走心",
+      "charCount": 84,
+      "quotePreview": "最大的遗憾，不是错过对的人，而是耗尽了最好的自己。曾经为爱奋不顾身，以为真心能换",
+      "files": {
+        "json": "quote-002.json",
+        "txt": "quote-002.txt"
+      }
+    },
+    {
+      "index": 3,
+      "id": "quote-003",
+      "category": "1",
+      "categoryLabel": "遗憾扎心",
+      "mood": "melancholy",
+      "theme": "遗憾扎心｜高共情、易走心",
+      "charCount": 83,
+      "quotePreview": "曾以为相爱就能走到最后，后来才懂感情有太多身不由己。你认真规划未来，他悄悄打算离",
+      "files": {
+        "json": "quote-003.json",
+        "txt": "quote-003.txt"
+      }
+    },
+    {
+      "index": 4,
+      "id": "quote-004",
+      "category": "1",
+      "categoryLabel": "遗憾扎心",
+      "mood": "melancholy",
+      "theme": "遗憾扎心｜高共情、易走心",
+      "charCount": 77,
+      "quotePreview": "你是我患得患失的梦，我是你可有可无的人。你拼尽全力挽留，他毫不在意得失。分手后最",
+      "files": {
+        "json": "quote-004.json",
+        "txt": "quote-004.txt"
+      }
+    },
+    {
+      "index": 5,
+      "id": "quote-005",
+      "category": "1",
+      "categoryLabel": "遗憾扎心",
+      "mood": "melancholy",
+      "theme": "遗憾扎心｜高共情、易走心",
+      "charCount": 88,
+      "quotePreview": "我以朋友的名义默默爱了你很久，小心翼翼、倾尽所有。总以为坚持就能被珍惜，真诚就能",
+      "files": {
+        "json": "quote-005.json",
+        "txt": "quote-005.txt"
+      }
+    },
+    {
+      "index": 6,
+      "id": "quote-006",
+      "category": "1",
+      "categoryLabel": "遗憾扎心",
+      "mood": "melancholy",
+      "theme": "遗憾扎心｜高共情、易走心",
+      "charCount": 84,
+      "quotePreview": "你只来过一阵子，我却怀念了一辈子。一场短暂相遇，惊艳了时光，耗尽了我往后所有温柔",
+      "files": {
+        "json": "quote-006.json",
+        "txt": "quote-006.txt"
+      }
+    },
+    {
+      "index": 7,
+      "id": "quote-007",
+      "category": "2",
+      "categoryLabel": "清醒成长",
+      "mood": "healing",
+      "theme": "清醒成长｜高转发、吸粉固粉",
+      "charCount": 85,
+      "quotePreview": "成长，就是把哭声调成静音，把情绪调成免打扰。从前受点委屈就四处倾诉，如今万般心事",
+      "files": {
+        "json": "quote-007.json",
+        "txt": "quote-007.txt"
+      }
+    },
+    {
+      "index": 8,
+      "id": "quote-008",
+      "category": "2",
+      "categoryLabel": "清醒成长",
+      "mood": "healing",
+      "theme": "清醒成长｜高转发、吸粉固粉",
+      "charCount": 84,
+      "quotePreview": "别卑微追赶任何人，与其耗费精力讨好，不如静下心来种草。等你自身足够优秀、繁花盛开",
+      "files": {
+        "json": "quote-008.json",
+        "txt": "quote-008.txt"
+      }
+    },
+    {
+      "index": 9,
+      "id": "quote-009",
+      "category": "2",
+      "categoryLabel": "清醒成长",
+      "mood": "neutral",
+      "theme": "清醒成长｜高转发、吸粉固粉",
+      "charCount": 82,
+      "quotePreview": "心软是病，情深致命。做人可以善良大度，但一定要有锋芒。无底线的包容和原谅，只会换",
+      "files": {
+        "json": "quote-009.json",
+        "txt": "quote-009.txt"
+      }
+    },
+    {
+      "index": 10,
+      "id": "quote-010",
+      "category": "2",
+      "categoryLabel": "清醒成长",
+      "mood": "healing",
+      "theme": "清醒成长｜高转发、吸粉固粉",
+      "charCount": 83,
+      "quotePreview": "成年人的世界，一半清醒，一半自愈。人生风雨只能自渡，喜怒哀乐只能自扛。不必逢人诉",
+      "files": {
+        "json": "quote-010.json",
+        "txt": "quote-010.txt"
+      }
+    },
+    {
+      "index": 11,
+      "id": "quote-011",
+      "category": "2",
+      "categoryLabel": "清醒成长",
+      "mood": "healing",
+      "theme": "清醒成长｜高转发、吸粉固粉",
+      "charCount": 80,
+      "quotePreview": "别再纠结人心冷暖，别再把情绪寄托于他人。成年人最大的清醒，就是先学会好好爱自己。",
+      "files": {
+        "json": "quote-011.json",
+        "txt": "quote-011.txt"
+      }
+    },
+    {
+      "index": 12,
+      "id": "quote-012",
+      "category": "2",
+      "categoryLabel": "清醒成长",
+      "mood": "neutral",
+      "theme": "清醒成长｜高转发、吸粉固粉",
+      "charCount": 82,
+      "quotePreview": "阅历越多，越懂得顺其自然。不属于你的缘分不必挽留，不在意你的人不必强求。人生本就",
+      "files": {
+        "json": "quote-012.json",
+        "txt": "quote-012.txt"
+      }
+    },
+    {
+      "index": 13,
+      "id": "quote-013",
+      "category": "3",
+      "categoryLabel": "婚姻亲密",
+      "mood": "melancholy",
+      "theme": "婚姻亲密｜戳中女性、高转化",
+      "charCount": 83,
+      "quotePreview": "婚姻里最可怕的不是争吵，而是无话可说，是枕边人的冷漠敷衍。白天各司其职，夜晚同床",
+      "files": {
+        "json": "quote-013.json",
+        "txt": "quote-013.txt"
+      }
+    },
+    {
+      "index": 14,
+      "id": "quote-014",
+      "category": "3",
+      "categoryLabel": "婚姻亲密",
+      "mood": "melancholy",
+      "theme": "婚姻亲密｜戳中女性、高转化",
+      "charCount": 82,
+      "quotePreview": "女人不怕婚姻吃苦、日子清贫，最怕倾尽所有付出，却不被理解、不被珍惜。为家庭舍弃热",
+      "files": {
+        "json": "quote-014.json",
+        "txt": "quote-014.txt"
+      }
+    },
+    {
+      "index": 15,
+      "id": "quote-015",
+      "category": "3",
+      "categoryLabel": "婚姻亲密",
+      "mood": "healing",
+      "theme": "婚姻亲密｜戳中女性、高转化",
+      "charCount": 80,
+      "quotePreview": "好的婚姻从不是一个人的独角戏，而是双向奔赴、彼此珍惜。没有完美的伴侣，只有互相体",
+      "files": {
+        "json": "quote-015.json",
+        "txt": "quote-015.txt"
+      }
+    },
+    {
+      "index": 16,
+      "id": "quote-016",
+      "category": "3",
+      "categoryLabel": "婚姻亲密",
+      "mood": "melancholy",
+      "theme": "婚姻亲密｜戳中女性、高转化",
+      "charCount": 82,
+      "quotePreview": "很多感情走散，无关时间与距离，全是败给了沉默和不懂珍惜。有话不肯说，误会慢慢攒，",
+      "files": {
+        "json": "quote-016.json",
+        "txt": "quote-016.txt"
+      }
+    },
+    {
+      "index": 17,
+      "id": "quote-017",
+      "category": "3",
+      "categoryLabel": "婚姻亲密",
+      "mood": "melancholy",
+      "theme": "婚姻亲密｜戳中女性、高转化",
+      "charCount": 80,
+      "quotePreview": "所有的离开都不是突然决定，所有的心冷都是一次次失望累积。那个曾经爱你、黏你的人，",
+      "files": {
+        "json": "quote-017.json",
+        "txt": "quote-017.txt"
+      }
+    },
+    {
+      "index": 18,
+      "id": "quote-018",
+      "category": "3",
+      "categoryLabel": "婚姻亲密",
+      "mood": "healing",
+      "theme": "婚姻亲密｜戳中女性、高转化",
+      "charCount": 80,
+      "quotePreview": "幸福的婚姻从不是靠运气，而是靠用心经营。柴米油盐虽消磨爱意，也最见证真心。少一点",
+      "files": {
+        "json": "quote-018.json",
+        "txt": "quote-018.txt"
+      }
+    },
+    {
+      "index": 19,
+      "id": "quote-019",
+      "category": "4",
+      "categoryLabel": "自我治愈",
+      "mood": "healing",
+      "theme": "自我治愈｜高收藏、慢热长效",
+      "charCount": 79,
+      "quotePreview": "人这一生，要学会允许一切发生，坦然接受所有结局。接受世事无常，接受人生不完美，接",
+      "files": {
+        "json": "quote-019.json",
+        "txt": "quote-019.txt"
+      }
+    },
+    {
+      "index": 20,
+      "id": "quote-020",
+      "category": "4",
+      "categoryLabel": "自我治愈",
+      "mood": "healing",
+      "theme": "自我治愈｜高收藏、慢热长效",
+      "charCount": 80,
+      "quotePreview": "累了就歇歇，不必事事逞强；难过了就落泪，不必假装坚强。你从不是无坚不摧的超人，脆",
+      "files": {
+        "json": "quote-020.json",
+        "txt": "quote-020.txt"
+      }
+    },
+    {
+      "index": 21,
+      "id": "quote-021",
+      "category": "4",
+      "categoryLabel": "自我治愈",
+      "mood": "healing",
+      "theme": "自我治愈｜高收藏、慢热长效",
+      "charCount": 79,
+      "quotePreview": "能治愈你的从来不是时间，而是内心的通透。时间只能淡化回忆，解不开心中执念。当你看",
+      "files": {
+        "json": "quote-021.json",
+        "txt": "quote-021.txt"
+      }
+    },
+    {
+      "index": 22,
+      "id": "quote-022",
+      "category": "4",
+      "categoryLabel": "自我治愈",
+      "mood": "healing",
+      "theme": "自我治愈｜高收藏、慢热长效",
+      "charCount": 75,
+      "quotePreview": "把遗憾留给过往，把温柔留给当下，把期待留给未来。过往不恋，旧事不扰，人生没有白走",
+      "files": {
+        "json": "quote-022.json",
+        "txt": "quote-022.txt"
+      }
+    },
+    {
+      "index": 23,
+      "id": "quote-023",
+      "category": "4",
+      "categoryLabel": "自我治愈",
+      "mood": "hopeful",
+      "theme": "自我治愈｜高收藏、慢热长效",
+      "charCount": 77,
+      "quotePreview": "不必追逐别人的光，你自己就是星辰；不必借他人温暖，自己便能活成太阳。别把希望寄托",
+      "files": {
+        "json": "quote-023.json",
+        "txt": "quote-023.txt"
+      }
+    },
+    {
+      "index": 24,
+      "id": "quote-024",
+      "category": "4",
+      "categoryLabel": "自我治愈",
+      "mood": "healing",
+      "theme": "自我治愈｜高收藏、慢热长效",
+      "charCount": 75,
+      "quotePreview": "人生最好的状态，是不慌不忙、不卑不亢。不攀比他人风光，不纠结过往遗憾，不强求无谓",
+      "files": {
+        "json": "quote-024.json",
+        "txt": "quote-024.txt"
+      }
+    },
+    {
+      "index": 25,
+      "id": "quote-025",
+      "category": "5",
+      "categoryLabel": "现实底气",
+      "mood": "neutral",
+      "theme": "现实底气｜戳人性、适合变现",
+      "charCount": 81,
+      "quotePreview": "成年人的底气，大多是钱给的。努力赚钱从不是庸俗，而是为了拥有对抗生活的底气。困境",
+      "files": {
+        "json": "quote-025.json",
+        "txt": "quote-025.txt"
+      }
+    },
+    {
+      "index": 26,
+      "id": "quote-026",
+      "category": "5",
+      "categoryLabel": "现实底气",
+      "mood": "neutral",
+      "theme": "现实底气｜戳人性、适合变现",
+      "charCount": 82,
+      "quotePreview": "别轻视金钱的意义，贫穷不仅限制眼界，更会磨灭尊严、消耗感情。很多关系的变淡，看似",
+      "files": {
+        "json": "quote-026.json",
+        "txt": "quote-026.txt"
+      }
+    },
+    {
+      "index": 27,
+      "id": "quote-027",
+      "category": "5",
+      "categoryLabel": "现实底气",
+      "mood": "neutral",
+      "theme": "现实底气｜戳人性、适合变现",
+      "charCount": 78,
+      "quotePreview": "女人经济独立，从不是为了强势，而是为了拥有选择的权利。不用为生计妥协婚姻，不用为",
+      "files": {
+        "json": "quote-027.json",
+        "txt": "quote-027.txt"
+      }
+    },
+    {
+      "index": 28,
+      "id": "quote-028",
+      "category": "5",
+      "categoryLabel": "现实底气",
+      "mood": "neutral",
+      "theme": "现实底气｜戳人性、适合变现",
+      "charCount": 76,
+      "quotePreview": "别在最好的年纪，沉溺感情、贪图安逸。人心易变、感情会凉，旁人终会离场，唯有能力和",
+      "files": {
+        "json": "quote-028.json",
+        "txt": "quote-028.txt"
+      }
+    },
+    {
+      "index": 29,
+      "id": "quote-029",
+      "category": "5",
+      "categoryLabel": "现实底气",
+      "mood": "neutral",
+      "theme": "现实底气｜戳人性、适合变现",
+      "charCount": 76,
+      "quotePreview": "做人可以善良有底线，但必须有实力、有底线。没有底气的善良格外廉价，没有能力的深情",
+      "files": {
+        "json": "quote-029.json",
+        "txt": "quote-029.txt"
+      }
+    },
+    {
+      "index": 30,
+      "id": "quote-030",
+      "category": "5",
+      "categoryLabel": "现实底气",
+      "mood": "neutral",
+      "theme": "现实底气｜戳人性、适合变现",
+      "charCount": 80,
+      "quotePreview": "生活从不会偏袒任何人，善良和委屈，换不来偏爱与垂怜。女人最大的依靠，从来不是他人",
+      "files": {
+        "json": "quote-030.json",
+        "txt": "quote-030.txt"
+      }
+    }
+  ]
+}

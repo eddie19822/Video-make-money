@@ -1,0 +1,31 @@
+{
+  "quoteId": "quote-019",
+  "quoteIndex": 19,
+  "speaker": "zh_male_shenyeboke_moon_bigtts",
+  "resourceId": "seed-tts-1.0",
+  "name": "经典配音模版（男）",
+  "mood": "healing",
+  "charCount": 79,
+  "durationSec": 20.424,
+  "timedCues": [
+    {
+      "text": "人这一生，要学会允许一切发生，坦然接受所有结局。",
+      "start": 0.185,
+      "end": 5.595
+    },
+    {
+      "text": "接受世事无常，接受人生不完美，接受遇见与离别、遗憾与失去。",
+      "start": 6.131,
+      "end": 12.891
+    },
+    {
+      "text": "学会与过往释怀，与自己和解，方能温柔从容地拥抱生活。",
+      "start": 13.418,
+      "end": 19.928
+    }
+  ],
+  "cueCount": 3,
+  "source": "async",
+  "taskId": "606f3b4c8b82453ab97b5635f2906f47",
+  "generatedAt": "2026-05-23T08:17:36.380Z"
+}

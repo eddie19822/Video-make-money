@@ -1,0 +1,31 @@
+{
+  "quoteId": "quote-014",
+  "quoteIndex": 14,
+  "speaker": "zh_male_shenyeboke_moon_bigtts",
+  "resourceId": "seed-tts-1.0",
+  "name": "经典配音模版（男）",
+  "mood": "melancholy",
+  "charCount": 82,
+  "durationSec": 20.688,
+  "timedCues": [
+    {
+      "text": "女人不怕婚姻吃苦、日子清贫，最怕倾尽所有付出，却不被理解、不被珍惜。",
+      "start": 0,
+      "end": 8.145
+    },
+    {
+      "text": "为家庭舍弃热爱，为孩子隐忍退让，所有辛苦委屈都当成理所当然。",
+      "start": 8.770000000000001,
+      "end": 15.82
+    },
+    {
+      "text": "一腔真心被辜负，是婚姻里最痛的遗憾。",
+      "start": 16.499000000000002,
+      "end": 20.159
+    }
+  ],
+  "cueCount": 3,
+  "source": "async",
+  "taskId": "7501c52cec9f41a297b122e94fcc0626",
+  "generatedAt": "2026-05-23T08:16:21.362Z"
+}

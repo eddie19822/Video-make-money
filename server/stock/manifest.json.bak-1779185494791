@@ -1,0 +1,92 @@
+[
+  {
+    "id": "stock-01",
+    "title": "rain window emotional",
+    "filename": "stock-01.mp4",
+    "duration": 13,
+    "width": 2160,
+    "height": 3840,
+    "pexelsId": 29886727,
+    "pexelsUrl": "https://www.pexels.com/video/raindrops-on-window-creating-melancholic-scene-29886727/",
+    "query": "rain window emotional",
+    "bytes": 34592793,
+    "moodTags": [
+      "melancholy"
+    ],
+    "primaryMood": "melancholy",
+    "moodScores": {
+      "melancholy": 4,
+      "healing": 0,
+      "hopeful": 0,
+      "neutral": 0
+    }
+  },
+  {
+    "id": "stock-09",
+    "title": "sunset silhouette mood",
+    "filename": "stock-09.mp4",
+    "duration": 13,
+    "width": 1080,
+    "height": 1920,
+    "pexelsId": 34762874,
+    "pexelsUrl": "https://www.pexels.com/video/silhouette-of-person-walking-at-sunset-34762874/",
+    "query": "sunset silhouette mood",
+    "bytes": 3352805,
+    "moodTags": [
+      "healing",
+      "melancholy"
+    ],
+    "primaryMood": "healing",
+    "moodScores": {
+      "melancholy": 4,
+      "healing": 6,
+      "hopeful": 0,
+      "neutral": 0
+    }
+  },
+  {
+    "id": "stock-10",
+    "title": "ocean waves calm",
+    "filename": "stock-10.mp4",
+    "duration": 15,
+    "width": 1080,
+    "height": 1920,
+    "pexelsId": 33098375,
+    "pexelsUrl": "https://www.pexels.com/video/glimmering-waves-at-sunset-33098375/",
+    "query": "ocean waves calm",
+    "bytes": 21955278,
+    "moodTags": [
+      "healing"
+    ],
+    "primaryMood": "healing",
+    "moodScores": {
+      "melancholy": 0,
+      "healing": 14,
+      "hopeful": 0,
+      "neutral": 0
+    }
+  },
+  {
+    "id": "stock-11",
+    "title": "cinematic emotional portrait",
+    "filename": "stock-11.mp4",
+    "duration": 10,
+    "width": 2160,
+    "height": 3840,
+    "pexelsId": 9370393,
+    "pexelsUrl": "https://www.pexels.com/video/the-cover-of-the-book-black-is-beautiful-9370393/",
+    "query": "cinematic emotional portrait",
+    "source": "pexels",
+    "bytes": 27384626,
+    "moodTags": [
+      "neutral"
+    ],
+    "primaryMood": "neutral",
+    "moodScores": {
+      "melancholy": 0,
+      "healing": 0,
+      "hopeful": 0,
+      "neutral": 4
+    }
+  }
+]

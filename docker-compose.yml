@@ -1,0 +1,17 @@
+services:
+  feel-quote:
+    build: .
+    container_name: feel-quote
+    network_mode: host
+    env_file:
+      - .env
+    environment:
+      NODE_ENV: production
+      PORT: "3847"
+      PUBLIC_PATH: /vlog
+      AI_MATCH_HUB_URL: ${AI_MATCH_HUB_URL:-http://127.0.0.1:3000}
+    volumes:
+      - ./server/output:/app/server/output
+      - ./server/uploads:/app/server/uploads
+      - ./server/data:/app/server/data
+    restart: unless-stopped

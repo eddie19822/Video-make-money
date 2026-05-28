@@ -1,0 +1,31 @@
+{
+  "quoteId": "quote-023",
+  "quoteIndex": 23,
+  "speaker": "zh_male_shenyeboke_moon_bigtts",
+  "resourceId": "seed-tts-1.0",
+  "name": "经典配音模版（男）",
+  "mood": "hopeful",
+  "charCount": 77,
+  "durationSec": 20.232,
+  "timedCues": [
+    {
+      "text": "不必追逐别人的光，你自己就是星辰；不必借他人温暖，自己便能活成太阳。",
+      "start": 0.095,
+      "end": 7.955
+    },
+    {
+      "text": "别把希望寄托在别人身上，不用渴望他人救赎。",
+      "start": 8.498,
+      "end": 13.457999999999998
+    },
+    {
+      "text": "内心丰盈、自身强大，才是这辈子最安稳的底气。",
+      "start": 14.044,
+      "end": 19.764
+    }
+  ],
+  "cueCount": 3,
+  "source": "async",
+  "taskId": "b7d42d9048a347db80d3aa1a12971a14",
+  "generatedAt": "2026-05-23T08:18:32.588Z"
+}

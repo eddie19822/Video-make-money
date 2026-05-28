@@ -1,0 +1,36 @@
+{
+  "quoteId": "quote-025",
+  "quoteIndex": 25,
+  "speaker": "zh_male_shenyeboke_moon_bigtts",
+  "resourceId": "seed-tts-1.0",
+  "name": "经典配音模版（男）",
+  "mood": "neutral",
+  "charCount": 81,
+  "durationSec": 21.528,
+  "timedCues": [
+    {
+      "text": "成年人的底气，大多是钱给的。",
+      "start": 0.135,
+      "end": 3.255
+    },
+    {
+      "text": "努力赚钱从不是庸俗，而是为了拥有对抗生活的底气。",
+      "start": 3.757,
+      "end": 9.737
+    },
+    {
+      "text": "困境时有退路，家人需要时不无助，受委屈时敢转身离开。",
+      "start": 10.249,
+      "end": 16.769
+    },
+    {
+      "text": "好好赚钱，是成年人最踏实的安全感。",
+      "start": 17.309,
+      "end": 21.039
+    }
+  ],
+  "cueCount": 4,
+  "source": "async",
+  "taskId": "8be34e8a709c4287a56db50a6b9dc20a",
+  "generatedAt": "2026-05-23T08:19:00.091Z"
+}

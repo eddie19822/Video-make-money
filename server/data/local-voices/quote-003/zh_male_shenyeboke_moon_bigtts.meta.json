@@ -1,0 +1,31 @@
+{
+  "quoteId": "quote-003",
+  "quoteIndex": 3,
+  "speaker": "zh_male_shenyeboke_moon_bigtts",
+  "resourceId": "seed-tts-1.0",
+  "name": "经典配音模版（男）",
+  "mood": "melancholy",
+  "charCount": 83,
+  "durationSec": 20.88,
+  "timedCues": [
+    {
+      "text": "曾以为相爱就能走到最后，后来才懂感情有太多身不由己。",
+      "start": 0.135,
+      "end": 6.925
+    },
+    {
+      "text": "你认真规划未来，他悄悄打算离开。",
+      "start": 7.33,
+      "end": 10.765
+    },
+    {
+      "text": "新鲜感打败偏爱，敷衍取代温柔，很多感情到最后，不过是一场自我感动、自作多情的遗憾。",
+      "start": 11.32,
+      "end": 20.369999999999997
+    }
+  ],
+  "cueCount": 3,
+  "source": "async",
+  "taskId": "9a1768d48d8d441f8f02423676702c76",
+  "generatedAt": "2026-05-23T08:13:23.245Z"
+}

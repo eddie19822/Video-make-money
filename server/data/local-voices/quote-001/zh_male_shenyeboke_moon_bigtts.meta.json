@@ -1,0 +1,36 @@
+{
+  "quoteId": "quote-001",
+  "quoteIndex": 1,
+  "speaker": "zh_male_shenyeboke_moon_bigtts",
+  "resourceId": "seed-tts-1.0",
+  "name": "经典配音模版（男）",
+  "mood": "melancholy",
+  "charCount": 92,
+  "durationSec": 24.048,
+  "timedCues": [
+    {
+      "text": "后来才懂，不是所有喜欢都有结果，有些人遇见，已是上上签。",
+      "start": 0.095,
+      "end": 6.415
+    },
+    {
+      "text": "你掏心掏肺、念念不忘，他却漠不关心、早已释怀。",
+      "start": 6.891,
+      "end": 12.576
+    },
+    {
+      "text": "单向奔赴的感情，终究只剩心酸。",
+      "start": 13.322,
+      "end": 16.512
+    },
+    {
+      "text": "成年人最无奈的，莫过于自己认真爱过，别人却只是路过。",
+      "start": 17.229999999999997,
+      "end": 23.57
+    }
+  ],
+  "cueCount": 4,
+  "source": "async",
+  "taskId": "866f2e8f270b44f8bac8cbd544397e3f",
+  "generatedAt": "2026-05-23T08:12:55.739Z"
+}

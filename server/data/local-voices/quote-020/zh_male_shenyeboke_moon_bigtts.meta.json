@@ -1,0 +1,31 @@
+{
+  "quoteId": "quote-020",
+  "quoteIndex": 20,
+  "speaker": "zh_male_shenyeboke_moon_bigtts",
+  "resourceId": "seed-tts-1.0",
+  "name": "经典配音模版（男）",
+  "mood": "healing",
+  "charCount": 80,
+  "durationSec": 19.656,
+  "timedCues": [
+    {
+      "text": "累了就歇歇，不必事事逞强；难过了就落泪，不必假装坚强。",
+      "start": 0.185,
+      "end": 6.085
+    },
+    {
+      "text": "你从不是无坚不摧的超人，脆弱迷茫都是人之常情。",
+      "start": 6.6770000000000005,
+      "end": 11.937
+    },
+    {
+      "text": "偶尔放松自愈，好好善待自己，才是一辈子最浪漫、最靠谱的修行。",
+      "start": 12.716,
+      "end": 19.166
+    }
+  ],
+  "cueCount": 3,
+  "source": "async",
+  "taskId": "9b4db59c70994b46acfdbc2793e7a0a7",
+  "generatedAt": "2026-05-23T08:17:49.448Z"
+}

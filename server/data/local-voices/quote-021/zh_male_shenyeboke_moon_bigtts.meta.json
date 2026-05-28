@@ -1,0 +1,36 @@
+{
+  "quoteId": "quote-021",
+  "quoteIndex": 21,
+  "speaker": "zh_male_shenyeboke_moon_bigtts",
+  "resourceId": "seed-tts-1.0",
+  "name": "经典配音模版（男）",
+  "mood": "healing",
+  "charCount": 79,
+  "durationSec": 22.392,
+  "timedCues": [
+    {
+      "text": "能治愈你的从来不是时间，而是内心的通透。",
+      "start": 0.115,
+      "end": 4.535
+    },
+    {
+      "text": "时间只能淡化回忆，解不开心中执念。",
+      "start": 5.079,
+      "end": 8.709
+    },
+    {
+      "text": "当你看淡得失、放下纠结、想通一切，所有的内耗与痛苦都会消散。",
+      "start": 9.32,
+      "end": 17.69
+    },
+    {
+      "text": "心宽一寸，人生便顺一丈。",
+      "start": 18.255,
+      "end": 21.955
+    }
+  ],
+  "cueCount": 4,
+  "source": "async",
+  "taskId": "ace47ff9543b48c4a5017c47278443b6",
+  "generatedAt": "2026-05-23T08:18:04.029Z"
+}

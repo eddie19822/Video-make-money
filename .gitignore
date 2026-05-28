@@ -1,0 +1,24 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.*.local
+.DS_Store
+*.log
+
+server/uploads/*
+!server/uploads/.gitkeep
+server/output/*
+!server/output/.gitkeep
+
+server/.secrets/
+server/data/library-usage-stats.json
+server/data/generated-bgm-by-user.json
+
+server/stock/bgm-candidates/
+server/stock/bgm-aigei-candidates/
+server/stock/bgm-aigei-candidates/*.mp3
+server/stock/bgm-aigei-candidates/*-raw.mp3
+
+# 本地预览页（非运行时必需）
+preview/

@@ -1,0 +1,15 @@
+{
+  "quoteId": "quote-028",
+  "quoteIndex": 28,
+  "speaker": "zh_female_jitangnv_uranus_bigtts",
+  "resourceId": "seed-tts-2.0",
+  "name": "经典配音模版（女）",
+  "mood": "neutral",
+  "charCount": 76,
+  "durationSec": 22.752,
+  "timedCues": null,
+  "cueCount": 0,
+  "source": "sse-2.0",
+  "taskId": null,
+  "generatedAt": "2026-05-23T08:19:33.921Z"
+}

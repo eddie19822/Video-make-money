@@ -1,0 +1,36 @@
+{
+  "quoteId": "quote-010",
+  "quoteIndex": 10,
+  "speaker": "zh_male_shenyeboke_moon_bigtts",
+  "resourceId": "seed-tts-1.0",
+  "name": "经典配音模版（男）",
+  "mood": "healing",
+  "charCount": 83,
+  "durationSec": 23.136,
+  "timedCues": [
+    {
+      "text": "成年人的世界，一半清醒，一半自愈。",
+      "start": 0.215,
+      "end": 4.095
+    },
+    {
+      "text": "人生风雨只能自渡，喜怒哀乐只能自扛。",
+      "start": 4.833,
+      "end": 9.623
+    },
+    {
+      "text": "不必逢人诉苦，不必强求理解，默默沉淀、悄悄蜕变。",
+      "start": 10.167,
+      "end": 15.817
+    },
+    {
+      "text": "沉默自愈、踏实努力，就是成年人最体面的生活状态。",
+      "start": 16.417,
+      "end": 22.637
+    }
+  ],
+  "cueCount": 4,
+  "source": "async",
+  "taskId": "193a2f85f7d34059a927b603f47e16db",
+  "generatedAt": "2026-05-23T08:15:22.302Z"
+}

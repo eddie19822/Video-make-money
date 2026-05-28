@@ -1,0 +1,31 @@
+{
+  "quoteId": "quote-017",
+  "quoteIndex": 17,
+  "speaker": "zh_male_shenyeboke_moon_bigtts",
+  "resourceId": "seed-tts-1.0",
+  "name": "经典配音模版（男）",
+  "mood": "melancholy",
+  "charCount": 80,
+  "durationSec": 21.216,
+  "timedCues": [
+    {
+      "text": "所有的离开都不是突然决定，所有的心冷都是一次次失望累积。",
+      "start": 0.095,
+      "end": 6.735
+    },
+    {
+      "text": "那个曾经爱你、黏你的人，不再吵闹、不再分享，不是不爱了，是心累了、彻底绝望了。",
+      "start": 7.363,
+      "end": 17.008
+    },
+    {
+      "text": "热情耗尽，只剩释怀和放手。",
+      "start": 17.637,
+      "end": 20.747
+    }
+  ],
+  "cueCount": 3,
+  "source": "async",
+  "taskId": "00ece6ca5c0445cc9494483c3e85ca88",
+  "generatedAt": "2026-05-23T08:17:09.344Z"
+}
